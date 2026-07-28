@@ -1,5 +1,5 @@
-Dataset,N compounds,Dropped missing SMILES
-DILIrank (with SMILES),887,95
-DILIst raw (with SMILES),1187,92
-DILIst deduplicated (with SMILES),504,22
-Combined ground truth (with SMILES),1391,117
+Dataset,N compounds,Dropped missing SMILES,Dropped invalid SMILES,Dropped duplicate SMILES
+DILIrank (with SMILES),885,95,0,2
+DILIst raw (with SMILES),1179,92,0,8
+DILIst deduplicated (with SMILES),504,22,0,0
+Combined ground truth (with SMILES),1389,117,0,2
