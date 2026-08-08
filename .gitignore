@@ -1,2 +1,4 @@
 
 resources/drugbank.xml
+.DS_Store
+.vscode/
