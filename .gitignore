@@ -1,4 +1,7 @@
 
-resources/drugbank.xml
 .DS_Store
 .vscode/
+known_metabolites/resources/hmdb/hmdb_metabolites.xml
+known_metabolites/resources/pharmmet/PharmMet.csv
+known_metabolites/resources/metxbiodb/metxbiodb.csv
+known_metabolites/resources/GLORYx/gloryx_reference_dataset.json

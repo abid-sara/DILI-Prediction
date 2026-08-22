@@ -1,0 +1,80 @@
+{
+  "extraction_name": "KEGG drug metabolism reaction extraction",
+  "molecules_with_metabolites": 13,
+  "metabolite_entries": 26,
+  "molecules_with_missing_metabolite_names": [],
+  "molecules_with_metabolites_missing_phase": [
+    {
+      "drug_id": "LT00060",
+      "compound_name": "Carbamazepine",
+      "n_known_metabolites": 3
+    },
+    {
+      "drug_id": "LT01029",
+      "compound_name": "Fluorouracil",
+      "n_known_metabolites": 1
+    },
+    {
+      "drug_id": "LT01056",
+      "compound_name": "Oxcarbazepine",
+      "n_known_metabolites": 1
+    },
+    {
+      "drug_id": "LT00160",
+      "compound_name": "Valproic acid",
+      "n_known_metabolites": 6
+    },
+    {
+      "drug_id": "902",
+      "compound_name": "Floxuridine",
+      "n_known_metabolites": 1
+    }
+  ],
+  "molecules_with_metabolites_missing_enzyme": [
+    {
+      "drug_id": "LT00060",
+      "compound_name": "Carbamazepine",
+      "n_known_metabolites": 3
+    },
+    {
+      "drug_id": "LT00013",
+      "compound_name": "Cyclophosphamide",
+      "n_known_metabolites": 1
+    },
+    {
+      "drug_id": "LT00097",
+      "compound_name": "Felbamate",
+      "n_known_metabolites": 2
+    },
+    {
+      "drug_id": "LT00562",
+      "compound_name": "Ifosfamide",
+      "n_known_metabolites": 1
+    },
+    {
+      "drug_id": "LT01466",
+      "compound_name": "Irinotecan hydrochloride",
+      "n_known_metabolites": 1
+    },
+    {
+      "drug_id": "LT01056",
+      "compound_name": "Oxcarbazepine",
+      "n_known_metabolites": 1
+    },
+    {
+      "drug_id": "LT00152",
+      "compound_name": "Tamoxifen citrate",
+      "n_known_metabolites": 4
+    },
+    {
+      "drug_id": "LT00160",
+      "compound_name": "Valproic acid",
+      "n_known_metabolites": 6
+    },
+    {
+      "drug_id": "343",
+      "compound_name": "methadone",
+      "n_known_metabolites": 1
+    }
+  ]
+}

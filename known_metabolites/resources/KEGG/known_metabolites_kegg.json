@@ -1,0 +1,288 @@
+{
+  "LT00060": {
+    "compound_name": "Carbamazepine",
+    "parent_smiles": "NC(=O)N1c2ccccc2C=Cc2ccccc21",
+    "metabolites": [
+      {
+        "metabolite_smiles": "NC(=O)N1c2ccccc2C2OC2c2ccccc21",
+        "metabolite_name": "Carbamazepine-10,11-epoxide",
+        "enzyme": "(RefSeq) CYP3A7-CYP3A51P protein;(RefSeq) cytochrome P450 1A1 isoform 1;(RefSeq) cytochrome P450 1A2;(RefSeq) cytochrome P450 1B1;(RefSeq) cytochrome P450 2A13;(RefSeq) cytochrome P450 2C18 isoform 1;(RefSeq) cytochrome P450 2C8 isoform a;(RefSeq) cytochrome P450 2D6;(RefSeq) cytochrome P450 2D6 isoform 1;(RefSeq) cytochrome P450 2D6-like;(RefSeq) cytochrome P450 2F1;(RefSeq) cytochrome P450 2J2;(RefSeq) cytochrome P450 2S1 precursor;(RefSeq) cytochrome P450 3A43 isoform 2;(RefSeq) cytochrome P450 3A5 isoform 1;(RefSeq) cytochrome P450 3A7;(RefSeq) cytochrome P450 4A11 isoform 1;(RefSeq) cytochrome P450 4A22 isoform 1;(RefSeq) cytochrome P450 4B1 isoform b;(RefSeq) cytochrome P450 4F11;(RefSeq) cytochrome P450 4F12;(RefSeq) cytochrome P450 4F8;(RefSeq) cytochrome P450 4X1 isoform 1;(RefSeq) cytochrome P450 4Z1;(RefSeq) cytochrome P450 family 2 subfamily D member 7 (gene/pseudogene)",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      },
+      {
+        "metabolite_smiles": "NC(=O)N1c2ccccc2C=Cc2ccc(O)cc21",
+        "metabolite_name": "3-Hydroxycarbamazepine",
+        "enzyme": "NaN",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      },
+      {
+        "metabolite_smiles": "NC(=O)N1c2ccccc2C=Cc2cc(O)ccc21",
+        "metabolite_name": "2-Hydroxycarbamazepine",
+        "enzyme": "NaN",
+        "phase": "NaN",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      }
+    ]
+  },
+  "LT00219": {
+    "compound_name": "Citalopram hydrobromide",
+    "parent_smiles": "CN(C)CCCC1(c2ccc(F)cc2)OCc2cc(C#N)ccc21",
+    "metabolites": [
+      {
+        "metabolite_smiles": "CNCCCC1(c2ccc(F)cc2)OCc2cc(C#N)ccc21",
+        "metabolite_name": "Demethylcitalopram",
+        "enzyme": "(RefSeq) CYP3A7-CYP3A51P protein;(RefSeq) cytochrome P450 1A1 isoform 1;(RefSeq) cytochrome P450 1A2;(RefSeq) cytochrome P450 1B1;(RefSeq) cytochrome P450 2A13;(RefSeq) cytochrome P450 2C18 isoform 1;(RefSeq) cytochrome P450 2C8 isoform a;(RefSeq) cytochrome P450 2D6;(RefSeq) cytochrome P450 2D6 isoform 1;(RefSeq) cytochrome P450 2D6-like;(RefSeq) cytochrome P450 2F1;(RefSeq) cytochrome P450 2J2;(RefSeq) cytochrome P450 2S1 precursor;(RefSeq) cytochrome P450 3A43 isoform 2;(RefSeq) cytochrome P450 3A5 isoform 1;(RefSeq) cytochrome P450 3A7;(RefSeq) cytochrome P450 4A11 isoform 1;(RefSeq) cytochrome P450 4A22 isoform 1;(RefSeq) cytochrome P450 4B1 isoform b;(RefSeq) cytochrome P450 4F11;(RefSeq) cytochrome P450 4F12;(RefSeq) cytochrome P450 4F8;(RefSeq) cytochrome P450 4X1 isoform 1;(RefSeq) cytochrome P450 4Z1;(RefSeq) cytochrome P450 family 2 subfamily D member 7 (gene/pseudogene)",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      },
+      {
+        "metabolite_smiles": "C[N+](C)([O-])CCCC1(c2ccc(F)cc2)OCc2cc(C#N)ccc21",
+        "metabolite_name": "Citalopram N-oxide",
+        "enzyme": "(RefSeq) CYP3A7-CYP3A51P protein;(RefSeq) cytochrome P450 1A1 isoform 1;(RefSeq) cytochrome P450 1A2;(RefSeq) cytochrome P450 1B1;(RefSeq) cytochrome P450 2A13;(RefSeq) cytochrome P450 2C18 isoform 1;(RefSeq) cytochrome P450 2C8 isoform a;(RefSeq) cytochrome P450 2D6;(RefSeq) cytochrome P450 2D6 isoform 1;(RefSeq) cytochrome P450 2D6-like;(RefSeq) cytochrome P450 2F1;(RefSeq) cytochrome P450 2J2;(RefSeq) cytochrome P450 2S1 precursor;(RefSeq) cytochrome P450 3A43 isoform 2;(RefSeq) cytochrome P450 3A5 isoform 1;(RefSeq) cytochrome P450 3A7;(RefSeq) cytochrome P450 4A11 isoform 1;(RefSeq) cytochrome P450 4A22 isoform 1;(RefSeq) cytochrome P450 4B1 isoform b;(RefSeq) cytochrome P450 4F11;(RefSeq) cytochrome P450 4F12;(RefSeq) cytochrome P450 4F8;(RefSeq) cytochrome P450 4X1 isoform 1;(RefSeq) cytochrome P450 4Z1;(RefSeq) cytochrome P450 family 2 subfamily D member 7 (gene/pseudogene)",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      }
+    ]
+  },
+  "LT00013": {
+    "compound_name": "Cyclophosphamide",
+    "parent_smiles": "O=P1(N(CCCl)CCCl)NCCCO1",
+    "metabolites": [
+      {
+        "metabolite_smiles": "O=P1(N(CCCl)CCCl)NC(O)CCO1",
+        "metabolite_name": "4-Hydroxycyclophosphamide",
+        "enzyme": "NaN",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      }
+    ]
+  },
+  "LT00097": {
+    "compound_name": "Felbamate",
+    "parent_smiles": "NC(=O)OCC(COC(N)=O)c1ccccc1",
+    "metabolites": [
+      {
+        "metabolite_smiles": "NC(=O)OCC(COC(N)=O)c1ccc(O)cc1",
+        "metabolite_name": "p-Hydroxyfelbamate",
+        "enzyme": "NaN",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      },
+      {
+        "metabolite_smiles": "NC(=O)OCC(O)(COC(N)=O)c1ccccc1",
+        "metabolite_name": "2-Hydroxyfelbamate",
+        "enzyme": "NaN",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      }
+    ]
+  },
+  "LT01029": {
+    "compound_name": "Fluorouracil",
+    "parent_smiles": "O=c1[nH]cc(F)c(=O)[nH]1",
+    "metabolites": [
+      {
+        "metabolite_smiles": "O=C1NCC(F)C(=O)N1",
+        "metabolite_name": "5,6-Dihydro-5-fluorouracil",
+        "enzyme": "(RefSeq) dihydropyrimidine dehydrogenase [NADP(+)] isoform 1",
+        "phase": "NaN",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      }
+    ]
+  },
+  "LT00562": {
+    "compound_name": "Ifosfamide",
+    "parent_smiles": "O=P1(NCCCl)OCCCN1CCCl",
+    "metabolites": [
+      {
+        "metabolite_smiles": "O=P1(NCCCl)OCCC(O)N1CCCl",
+        "metabolite_name": "4-Hydroxyifosfamide",
+        "enzyme": "NaN",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      }
+    ]
+  },
+  "LT01466": {
+    "compound_name": "Irinotecan hydrochloride",
+    "parent_smiles": "CCc1c2c(nc3ccc(OC(=O)N4CCC(N5CCCCC5)CC4)cc13)-c1cc3c(c(=O)n1C2)COC(=O)[C@]3(O)CC",
+    "metabolites": [
+      {
+        "metabolite_smiles": "CCc1c2c(nc3ccc(OC(=O)N4CCC(NCCCCC(=O)O)CC4)cc13)-c1cc3c(c(=O)n1C2)COC(=O)[C@]3(O)CC",
+        "metabolite_name": "APC",
+        "enzyme": "NaN",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      }
+    ]
+  },
+  "LT01905": {
+    "compound_name": "Lidocaine",
+    "parent_smiles": "CCN(CC)CC(=O)Nc1c(C)cccc1C",
+    "metabolites": [
+      {
+        "metabolite_smiles": "CCNCC(=O)Nc1c(C)cccc1C",
+        "metabolite_name": "Monoethylglycinexylidide",
+        "enzyme": "(RefSeq) CYP3A7-CYP3A51P protein;(RefSeq) cytochrome P450 1A1 isoform 1;(RefSeq) cytochrome P450 1A2;(RefSeq) cytochrome P450 1B1;(RefSeq) cytochrome P450 2A13;(RefSeq) cytochrome P450 2C18 isoform 1;(RefSeq) cytochrome P450 2C8 isoform a;(RefSeq) cytochrome P450 2D6;(RefSeq) cytochrome P450 2D6 isoform 1;(RefSeq) cytochrome P450 2D6-like;(RefSeq) cytochrome P450 2F1;(RefSeq) cytochrome P450 2J2;(RefSeq) cytochrome P450 2S1 precursor;(RefSeq) cytochrome P450 3A43 isoform 2;(RefSeq) cytochrome P450 3A5 isoform 1;(RefSeq) cytochrome P450 3A7;(RefSeq) cytochrome P450 4A11 isoform 1;(RefSeq) cytochrome P450 4A22 isoform 1;(RefSeq) cytochrome P450 4B1 isoform b;(RefSeq) cytochrome P450 4F11;(RefSeq) cytochrome P450 4F12;(RefSeq) cytochrome P450 4F8;(RefSeq) cytochrome P450 4X1 isoform 1;(RefSeq) cytochrome P450 4Z1;(RefSeq) cytochrome P450 family 2 subfamily D member 7 (gene/pseudogene)",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      },
+      {
+        "metabolite_smiles": "CCN(CC)CC(=O)Nc1c(C)ccc(O)c1C",
+        "metabolite_name": "3-Hydroxylidocaine",
+        "enzyme": "(RefSeq) CYP3A7-CYP3A51P protein;(RefSeq) cytochrome P450 1A1 isoform 1;(RefSeq) cytochrome P450 1A2;(RefSeq) cytochrome P450 1B1;(RefSeq) cytochrome P450 2A13;(RefSeq) cytochrome P450 2C18 isoform 1;(RefSeq) cytochrome P450 2C8 isoform a;(RefSeq) cytochrome P450 2D6;(RefSeq) cytochrome P450 2D6 isoform 1;(RefSeq) cytochrome P450 2D6-like;(RefSeq) cytochrome P450 2F1;(RefSeq) cytochrome P450 2J2;(RefSeq) cytochrome P450 2S1 precursor;(RefSeq) cytochrome P450 3A43 isoform 2;(RefSeq) cytochrome P450 3A5 isoform 1;(RefSeq) cytochrome P450 3A7;(RefSeq) cytochrome P450 4A11 isoform 1;(RefSeq) cytochrome P450 4A22 isoform 1;(RefSeq) cytochrome P450 4B1 isoform b;(RefSeq) cytochrome P450 4F11;(RefSeq) cytochrome P450 4F12;(RefSeq) cytochrome P450 4F8;(RefSeq) cytochrome P450 4X1 isoform 1;(RefSeq) cytochrome P450 4Z1;(RefSeq) cytochrome P450 family 2 subfamily D member 7 (gene/pseudogene)",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      }
+    ]
+  },
+  "LT01056": {
+    "compound_name": "Oxcarbazepine",
+    "parent_smiles": "NC(=O)N1c2ccccc2CC(=O)c2ccccc21",
+    "metabolites": [
+      {
+        "metabolite_smiles": "NC(=O)N1c2ccccc2CC(O)c2ccccc21",
+        "metabolite_name": "10-Hydroxycarbazepine",
+        "enzyme": "NaN",
+        "phase": "NaN",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      }
+    ]
+  },
+  "LT00152": {
+    "compound_name": "Tamoxifen citrate",
+    "parent_smiles": "CC/C(=C(\\c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1",
+    "metabolites": [
+      {
+        "metabolite_smiles": "CC/C(=C(\\c1ccccc1)c1ccc(OCC[N+](C)(C)[O-])cc1)c1ccccc1",
+        "metabolite_name": "Tamoxifen N-oxide",
+        "enzyme": "(RefSeq) dimethylaniline monooxygenase [N-oxide-forming] 4;(RefSeq) flavin-containing monooxygenase 1 isoform b;(RefSeq) flavin-containing monooxygenase 2 isoform a;(RefSeq) flavin-containing monooxygenase 3 isoform a;(RefSeq) flavin-containing monooxygenase 5 isoform 1",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      },
+      {
+        "metabolite_smiles": "CC/C(=C(\\c1ccc(O)cc1)c1ccc(OCCN(C)C)cc1)c1ccccc1",
+        "metabolite_name": "Hydroxytamoxifen",
+        "enzyme": "(RefSeq) CYP3A7-CYP3A51P protein;(RefSeq) cytochrome P450 1A1 isoform 1;(RefSeq) cytochrome P450 1A2;(RefSeq) cytochrome P450 1B1;(RefSeq) cytochrome P450 2A13;(RefSeq) cytochrome P450 2C18 isoform 1;(RefSeq) cytochrome P450 2C8 isoform a;(RefSeq) cytochrome P450 2D6;(RefSeq) cytochrome P450 2D6 isoform 1;(RefSeq) cytochrome P450 2D6-like;(RefSeq) cytochrome P450 2F1;(RefSeq) cytochrome P450 2J2;(RefSeq) cytochrome P450 2S1 precursor;(RefSeq) cytochrome P450 3A43 isoform 2;(RefSeq) cytochrome P450 3A5 isoform 1;(RefSeq) cytochrome P450 3A7;(RefSeq) cytochrome P450 4A11 isoform 1;(RefSeq) cytochrome P450 4A22 isoform 1;(RefSeq) cytochrome P450 4B1 isoform b;(RefSeq) cytochrome P450 4F11;(RefSeq) cytochrome P450 4F12;(RefSeq) cytochrome P450 4F8;(RefSeq) cytochrome P450 4X1 isoform 1;(RefSeq) cytochrome P450 4Z1;(RefSeq) cytochrome P450 family 2 subfamily D member 7 (gene/pseudogene)",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      },
+      {
+        "metabolite_smiles": "CC/C(=C(\\c1ccccc1)c1ccc(OCCNC)cc1)c1ccccc1",
+        "metabolite_name": "N-Desmethyltamoxifen",
+        "enzyme": "NaN",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      },
+      {
+        "metabolite_smiles": "CC(O)/C(=C(\\c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1",
+        "metabolite_name": "alpha-Hydroxytamoxifen",
+        "enzyme": "NaN",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      }
+    ]
+  },
+  "LT00160": {
+    "compound_name": "Valproic acid",
+    "parent_smiles": "CCCC(CCC)C(=O)O",
+    "metabolites": [
+      {
+        "metabolite_smiles": "C=CCC(CCC)C(=O)O",
+        "metabolite_name": "2-n-Propyl-4-pentenoic acid",
+        "enzyme": "NaN",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      },
+      {
+        "metabolite_smiles": "CCCC(CC(C)O)C(=O)O",
+        "metabolite_name": "4-Hydroxyvalproic acid",
+        "enzyme": "NaN",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      },
+      {
+        "metabolite_smiles": "CCCC(CCCO)C(=O)O",
+        "metabolite_name": "5-Hydroxyvalproic acid",
+        "enzyme": "NaN",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      },
+      {
+        "metabolite_smiles": "CCCC(C(=O)O)C(O)CC",
+        "metabolite_name": "3-Hydroxyvalproic acid",
+        "enzyme": "NaN",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      },
+      {
+        "metabolite_smiles": "CC/C=C(\\CCC)C(=O)O",
+        "metabolite_name": "2-n-Propyl-2-pentenoic acid",
+        "enzyme": "NaN",
+        "phase": "NaN",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      },
+      {
+        "metabolite_smiles": "C/C=C\\C(CCC)C(=O)O",
+        "metabolite_name": "2-n-Propyl-3-pentenoic acid",
+        "enzyme": "NaN",
+        "phase": "NaN",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      }
+    ]
+  },
+  "343": {
+    "compound_name": "methadone",
+    "parent_smiles": "CCC(=O)C(CC(C)N(C)C)(c1ccccc1)c1ccccc1",
+    "metabolites": [
+      {
+        "metabolite_smiles": "C/C=C1/N(C)C(C)CC1(c1ccccc1)c1ccccc1",
+        "metabolite_name": "2-Ethylidene-1,5-dimethyl-3,3-diphenylpyrrolidine",
+        "enzyme": "NaN",
+        "phase": "I",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      }
+    ]
+  },
+  "902": {
+    "compound_name": "Floxuridine",
+    "parent_smiles": "O=c1[nH]c(=O)n([C@H]2C[C@H](O)[C@@H](CO)O2)cc1F",
+    "metabolites": [
+      {
+        "metabolite_smiles": "O=c1[nH]c(=O)n([C@H]2C[C@H](O)[C@@H](COP(=O)(O)O)O2)cc1F",
+        "metabolite_name": "5-Fluorodeoxyuridine monophosphate",
+        "enzyme": "(RefSeq) thymidine kinase;(RefSeq) thymidine kinase 2",
+        "phase": "NaN",
+        "source": "KEGG_drug_metabolism_reaction",
+        "tier": "known_metabolite"
+      }
+    ]
+  }
+}
