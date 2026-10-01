@@ -1,0 +1,44 @@
+{
+  "model": "SVC(kernel=precomputed Tanimoto)",
+  "params": {
+    "C": 1.0,
+    "class_weight": "balanced"
+  },
+  "fp_kw": {
+    "minPath": 1,
+    "maxPath": 7,
+    "fpSize": 2048
+  },
+  "summary": [
+    {
+      "scope": "pool->pool",
+      "n_val": 277.8,
+      "auroc_mean": 0.7088,
+      "auroc_std": 0.0347,
+      "mcc_mean": 0.3162,
+      "mcc_std": 0.058,
+      "f1_mean": 0.7384,
+      "f1_std": 0.0236
+    },
+    {
+      "scope": "pool->tierA",
+      "n_val": 132.6,
+      "auroc_mean": 0.6892,
+      "auroc_std": 0.0384,
+      "mcc_mean": 0.2964,
+      "mcc_std": 0.0841,
+      "f1_mean": 0.7752,
+      "f1_std": 0.0286
+    },
+    {
+      "scope": "tierA->tierA",
+      "n_val": 132.6,
+      "auroc_mean": 0.6661,
+      "auroc_std": 0.0388,
+      "mcc_mean": 0.246,
+      "mcc_std": 0.0637,
+      "f1_mean": 0.7551,
+      "f1_std": 0.0225
+    }
+  ]
+}

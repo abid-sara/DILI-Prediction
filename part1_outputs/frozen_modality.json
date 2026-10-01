@@ -1,0 +1,32 @@
+{
+  "modality": "Fingerprint",
+  "champion": "RDKit FP (2048-bit), SVM-Tanimoto, raw",
+  "cv_auroc_mean": 0.6895,
+  "cv_auroc_std": 0.0348,
+  "baseline_table": [
+    {
+      "modality": "Fingerprint",
+      "champion": "RDKit FP (2048-bit), SVM-Tanimoto, raw",
+      "cv_auroc_mean": 0.6895,
+      "cv_auroc_std": 0.0348
+    },
+    {
+      "modality": "Descriptor",
+      "champion": "Extra Trees",
+      "cv_auroc_mean": 0.667,
+      "cv_auroc_std": 0.054
+    },
+    {
+      "modality": "SMILES",
+      "champion": "BiLSTM",
+      "cv_auroc_mean": 0.6652,
+      "cv_auroc_std": 0.0356
+    },
+    {
+      "modality": "Graph",
+      "champion": "GAT",
+      "cv_auroc_mean": 0.6571,
+      "cv_auroc_std": 0.0317
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "N": 41,
+  "coverage_target": 0.95,
+  "coverage_at_N": 0.9516129032258065,
+  "N90": 31,
+  "N95": 41,
+  "denominator_drugs": 1364,
+  "n_truncated_drugs": 66,
+  "n_metabolites_dropped": 3758,
+  "n_metabolites_total": 29068,
+  "cap_derived_from": "predicted_consensus",
+  "predicted_consensus_total": 29068,
+  "tier_b_mode": "union",
+  "dedup_by_skeleton": false
+}
