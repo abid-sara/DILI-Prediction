@@ -1,0 +1,631 @@
+{
+  "config": {
+    "consensus_path": "data/metabolites/generated/clean_merged/metabolites_agreement_only.parquet",
+    "known_path": "data/metabolites/known/known_metabolites_merged_final.parquet",
+    "out_dir": "data/Final_datasets",
+    "max_parent_heavy_atoms": 60,
+    "min_parent_heavy_atoms": 5,
+    "max_peptide_bonds": 4,
+    "min_metabolite_heavy_atoms": 5,
+    "derivation_check": true,
+    "derivation_sim_flag": 0.25,
+    "derivation_min_fraction": 0.5,
+    "mcs_timeout_s": 1,
+    "derivation_apply_to": [
+      "known",
+      "predicted"
+    ],
+    "drop_shared_endogenous": true,
+    "shared_min_parents": 5,
+    "shared_max_heavy_atoms": 12,
+    "endogenous_list_path": null,
+    "n_splits": 5,
+    "n_repeats": 5,
+    "seed": 42,
+    "near_dup_tanimoto": 0.85
+  },
+  "waterfall": [
+    {
+      "step": "1. flattened input",
+      "known_rows": 1147,
+      "predicted_rows": 29652,
+      "drugs": 1365,
+      "note": ""
+    },
+    {
+      "step": "2. parent filter",
+      "known_rows": 1116,
+      "predicted_rows": 23183,
+      "drugs": 1291,
+      "note": "removed 87 parents"
+    },
+    {
+      "step": "3. standardised, unparseable removed",
+      "known_rows": 1116,
+      "predicted_rows": 23183,
+      "drugs": 1291,
+      "note": ""
+    },
+    {
+      "step": "4. parent-self removed, duplicates merged",
+      "known_rows": 861,
+      "predicted_rows": 23183,
+      "drugs": 1291,
+      "note": ""
+    },
+    {
+      "step": "5a. tiny fragments removed",
+      "known_rows": 853,
+      "predicted_rows": 22895,
+      "drugs": 1291,
+      "note": ""
+    },
+    {
+      "step": "5b. not derived from parent removed",
+      "known_rows": 842,
+      "predicted_rows": 22806,
+      "drugs": 1285,
+      "note": ""
+    },
+    {
+      "step": "5c. shared+small / endogenous removed",
+      "known_rows": 842,
+      "predicted_rows": 22480,
+      "drugs": 1284,
+      "note": ""
+    },
+    {
+      "step": "6. merged known + predicted",
+      "known_rows": 842,
+      "predicted_rows": 21807,
+      "drugs": 1284,
+      "note": "22649 merged rows"
+    },
+    {
+      "step": "6. merged known + predicted",
+      "known_rows": 842,
+      "predicted_rows": 21807,
+      "drugs": 1284,
+      "note": "22649 merged rows"
+    },
+    {
+      "step": "6. merged known + predicted",
+      "known_rows": 842,
+      "predicted_rows": 21807,
+      "drugs": 1284,
+      "note": "22649 merged rows"
+    }
+  ],
+  "tierA": {
+    "drugs": 379,
+    "metabolites": 842
+  },
+  "tierB": {
+    "drugs": 1284,
+    "metabolites": 22649
+  },
+  "parents_removed": [
+    {
+      "parent_ik": "AEBYHKKMCWUMKX-LNTZDJBBSA-K",
+      "name": "Gallium ga-68 gozetotide",
+      "parent_ha": 67,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "ANIAZGVDEUQPRI-ZJQCGQFWSA-N",
+      "name": "Etelcalcetide",
+      "parent_ha": 71,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "APKFDSVGJQXUKY-INPOYWNPSA-N",
+      "name": "Amphotericin B",
+      "parent_ha": 65,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "AZFBLLCNOQPJGJ-VXTBVIBXSA-N",
+      "name": "Rifabutin",
+      "parent_ha": 61,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "BBBFJLBPOGFECG-VJVYQDLKSA-N",
+      "name": "Calcitonin salmon",
+      "parent_ha": 239,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "BICRTLVBTLFLRD-PTWUADNWSA-N",
+      "name": "Voclosporin",
+      "parent_ha": 86,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "BLMPQMFVWMYDKT-NZTKNTHTSA-N",
+      "name": "Carfilzomib",
+      "parent_ha": 52,
+      "parent_reason": "peptide_like"
+    },
+    {
+      "parent_ik": "BMQGVNUXMIRLCK-OAGWZNDDSA-N",
+      "name": "Cabazitaxel",
+      "parent_ha": 60,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "BVISQZFBLRSESR-XSCWXTNMSA-N",
+      "name": "Abaloparatide",
+      "parent_ha": 279,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "CBPNZQVSJQDFBE-FUXHJELOSA-N",
+      "name": "Temsirolimus",
+      "parent_ha": 73,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "CFCUWKMKBJTWLW-BKHRDMLASA-N",
+      "name": "Plicamycin",
+      "parent_ha": 76,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "CLKOFPXJLQSYAH-ABRJDSQDSA-N",
+      "name": "Bacitracin",
+      "parent_ha": 100,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "CZGUSIXMZVURDU-JZXHSEFVSA-N",
+      "name": "Angiotensin ii acetate",
+      "parent_ha": 75,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "CZKPOZZJODAYPZ-LROMGURASA-N",
+      "name": "Eptifibatide",
+      "parent_ha": 57,
+      "parent_reason": "peptide_like"
+    },
+    {
+      "parent_ik": "DEQANNDTNATYII-OULOTJBUSA-N",
+      "name": "Octreotide acetate",
+      "parent_ha": 71,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "DLSWIYLPEUIQAV-CCUURXOWSA-N",
+      "name": "Semaglutide",
+      "parent_ha": 291,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "DNHPDWGIXIMXSA-CXNSMIOJSA-N",
+      "name": "Tenapanor hydrochloride",
+      "parent_ha": 74,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "DOAKLVKFURWEDJ-QCMAZARJSA-N",
+      "name": "Daptomycin",
+      "parent_ha": 115,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "FGDZQCVHDSGLHJ-RYDPDVNUSA-M",
+      "name": "Rubidium chloride rb-82",
+      "parent_ha": 1,
+      "parent_reason": "too_small"
+    },
+    {
+      "parent_ik": "GFIJNRVAKGFPGQ-LIJARHBVSA-N",
+      "name": "Leuprolide acetate",
+      "parent_ha": 87,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "GJNXBNATEDXMAK-PFLSVRRQSA-N",
+      "name": "Ganirelix acetate",
+      "parent_ha": 112,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "HDHDTKMUACZDAA-PHNIDTBTSA-N",
+      "name": "Setmelanotide acetate",
+      "parent_ha": 78,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "HKVAMNSJSFKALM-GKUWKFKPSA-N",
+      "name": "Everolimus",
+      "parent_ha": 68,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "HPNRHPKXQZSDFX-OAQDCNSJSA-N",
+      "name": "Nesiritide",
+      "parent_ha": 239,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "HTQBXNHDCUEHJF-XWLPCZSASA-N",
+      "name": "Exenatide synthetic",
+      "parent_ha": 295,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "IDLFZVILOHSSID-OVLDLUHVSA-N",
+      "name": "Corticotropin",
+      "parent_ha": 322,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "IGYWDDBBJPSOTG-WBAGYEQSSA-N",
+      "name": "Vosoritide",
+      "parent_ha": 286,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "IJRLLVFQGCCPPI-NVGRTJHCSA-L",
+      "name": "Copper cu-64 dotatate",
+      "parent_ha": 100,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "ILVYCEVXHALBSC-OTBYEXOQSA-N",
+      "name": "mivacurium",
+      "parent_ha": 74,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "IPQVTOJGNYVQEO-JLDSCGAUSA-N",
+      "name": "Sennoside",
+      "parent_ha": 62,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "IZTQOLKUZKXIRV-YRVFCXMDSA-N",
+      "name": "Sincalide",
+      "parent_ha": 78,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "JHVAMHSQVVQIOT-MFAJLEFUSA-N",
+      "name": "Anidulafungin",
+      "parent_ha": 82,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "JYIKNQVWKBUSNH-WVDDFWQHSA-N",
+      "name": "caspofungin",
+      "parent_ha": 77,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "KANJSNBRCNMZMV-ABRZTLGGSA-N",
+      "name": "Fondaparinux sodium",
+      "parent_ha": 91,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "KBZOIRJILGZLEJ-LGYYRGKSSA-N",
+      "name": "Argipressin",
+      "parent_ha": 75,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "KKNIUBFRGPFELP-UHFFFAOYSA-N",
+      "name": "secretin",
+      "parent_ha": 215,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "KXGCNMMJRFDFNR-WDRJZQOASA-N",
+      "name": "Linaclotide",
+      "parent_ha": 101,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "LEHSKCILCGLHIK-DLRMDCPISA-N",
+      "name": "Growth Hormone",
+      "parent_ha": 136,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+      "name": "Ethanol",
+      "parent_ha": 3,
+      "parent_reason": "too_small"
+    },
+    {
+      "parent_ik": "LQBVNQSMGBZMKD-UHFFFAOYSA-N",
+      "name": "Venetoclax",
+      "parent_ha": 61,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "LXZZYRPGZAFOLE-UHFFFAOYSA-L",
+      "name": "Cisplatin",
+      "parent_ha": 1,
+      "parent_reason": "too_small"
+    },
+    {
+      "parent_ik": "LYCAIKOWRPUZTN-UHFFFAOYSA-N",
+      "name": "Ethylene glycol",
+      "parent_ha": 4,
+      "parent_reason": "too_small"
+    },
+    {
+      "parent_ik": "MYFXBBAEXORJNB-UHFFFAOYSA-N",
+      "name": "CALCIUM CARBIMIDE",
+      "parent_ha": 3,
+      "parent_reason": "too_small"
+    },
+    {
+      "parent_ik": "MYPYJXKWCTUITO-LYRMYLQWSA-N",
+      "name": "Vancomycin hydrochloride",
+      "parent_ha": 101,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "NEYNJQRKHLUJRU-DZUOILHNSA-N",
+      "name": "Pentagastrin",
+      "parent_ha": 54,
+      "parent_reason": "peptide_like"
+    },
+    {
+      "parent_ik": "NLXLAEXVIDQMFP-UHFFFAOYSA-N",
+      "name": "Ammonium chloride",
+      "parent_ha": 1,
+      "parent_reason": "too_small"
+    },
+    {
+      "parent_ik": "NZPIUJUFIFZSPW-UHFFFAOYSA-H",
+      "name": "Lanthanum carbonate",
+      "parent_ha": 4,
+      "parent_reason": "too_small"
+    },
+    {
+      "parent_ik": "OGBMKVWORPGQRR-UMXFMPSGSA-N",
+      "name": "Teriparatide acetate",
+      "parent_ha": 289,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "OGWKCGZFUXNPDA-XQKSVPLYSA-N",
+      "name": "Vincristine sulfate",
+      "parent_ha": 60,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "OIRCOABEOLEUMC-GEJPAHFPSA-N",
+      "name": "Bivalirudin",
+      "parent_ha": 155,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "ORNDKVCWLUZAQL-FOWIMTFFSA-N",
+      "name": "somatropin recombinant",
+      "parent_ha": 369,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "ORTQZVOHEJQUHG-UHFFFAOYSA-L",
+      "name": "Cupric chloride",
+      "parent_ha": 3,
+      "parent_reason": "too_small"
+    },
+    {
+      "parent_ik": "OTMSDBZUPAUEDD-UHFFFAOYSA-N",
+      "name": "Dimethyl fumarate",
+      "parent_ha": 2,
+      "parent_reason": "too_small"
+    },
+    {
+      "parent_ik": "OYVAGSVQBOHSSS-WXFSZRTFSA-O",
+      "name": "bleomycin",
+      "parent_ha": 96,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "PDXNSXLPXJFETD-DYVQZXGMSA-N",
+      "name": "Pafolacianine sodium",
+      "parent_ha": 91,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "PEASPLKKXBYDKL-FXEVSJAOSA-N",
+      "name": "enfuvirtide",
+      "parent_ha": 319,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "PIEUQSKUWLMALL-YABMTYFHSA-N",
+      "name": "Micafungin sodium",
+      "parent_ha": 89,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "PMATZTZNYRCHOR-CGLBZJNRSA-N",
+      "name": "Cyclosporine",
+      "parent_ha": 85,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "PUDHBTGHUJUUFI-SCTWWAJVSA-N",
+      "name": "Lanreotide",
+      "parent_ha": 77,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "PUZPDOWCWNUUKD-ULWFUOSBSA-M",
+      "name": "Sodium fluoride f-18",
+      "parent_ha": 1,
+      "parent_reason": "too_small"
+    },
+    {
+      "parent_ik": "PZBPHYLKIMOZPR-FIYGWYQWSA-K",
+      "name": "Gallium ga-68 edotreotide",
+      "parent_ha": 99,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "QEEJLLNYQOBRRM-KSHGRFHLSA-N",
+      "name": "Corticorelin ovine triflutate",
+      "parent_ha": 328,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "QFJCIRLUMZQUOT-HPLJOQBZSA-N",
+      "name": "Sirolimus",
+      "parent_ha": 65,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "RCINICONZNJXQF-MZXODVADSA-N",
+      "name": "Paclitaxel",
+      "parent_ha": 62,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "RJURFGZVJUQBHK-IIXSONLDSA-N",
+      "name": "Dactinomycin",
+      "parent_ha": 90,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "RMRCNWBMXRMIRW-WZHZPDAFSA-L",
+      "name": "Cyanocobalamin",
+      "parent_ha": 90,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "RZRMFQMNPDPAIX-AJTOSFMRSA-N",
+      "name": "Dasiglucagon hydrochloride",
+      "parent_ha": 240,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "TZIRZGBAFTZREM-MKAGXXMWSA-N",
+      "name": "Pramlintide acetate",
+      "parent_ha": 277,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "UIIMBOGNXHQVGW-UHFFFAOYSA-M",
+      "name": "Sodium bicarbonate",
+      "parent_ha": 4,
+      "parent_reason": "too_small"
+    },
+    {
+      "parent_ik": "VBGWSQKGUZHFPS-VGMMZINCSA-N",
+      "name": "Ecallantide",
+      "parent_ha": 492,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "VQOXZBDYSJBXMA-RKEBNKJGSA-N",
+      "name": "Nystatin",
+      "parent_ha": 65,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "VXKHXGOKWPXYNA-PGBVPBMZSA-N",
+      "name": "TRIPTORELIN",
+      "parent_ha": 95,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "WDZCUPBHRAEYDL-GZAUEHORSA-N",
+      "name": "rifapentine",
+      "parent_ha": 63,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "WHRODDIHRRDWEW-VTHZAVIASA-N",
+      "name": "Sugammadex sodium",
+      "parent_ha": 128,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "WMSYWJSZGVOIJW-ONUALHDOSA-L",
+      "name": "Mivacurium chloride",
+      "parent_ha": 74,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "WTFXARWRTYJXII-UHFFFAOYSA-N",
+      "name": "Ferumoxytol",
+      "parent_ha": 1,
+      "parent_reason": "too_small"
+    },
+    {
+      "parent_ik": "XBJPSVQFCQFGDC-WSCOIBMGSA-K",
+      "name": "Gallium dotatate ga-68",
+      "parent_ha": 100,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+      "name": "Sterile water",
+      "parent_ha": 1,
+      "parent_reason": "too_small"
+    },
+    {
+      "parent_ik": "XNOPRXBHLZRZKH-DSZYJQQASA-N",
+      "name": "Oxytocin",
+      "parent_ha": 69,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "XRKMNJXYOFSTBE-UHFFFAOYSA-N",
+      "name": "Sodium nitroprusside",
+      "parent_ha": 1,
+      "parent_reason": "too_small"
+    },
+    {
+      "parent_ik": "XXROGKLTLUQVRX-UHFFFAOYSA-N",
+      "name": "allyl alcohol",
+      "parent_ha": 4,
+      "parent_reason": "too_small"
+    },
+    {
+      "parent_ik": "YSDQQAXHVYUZIW-QCIJIYAXSA-N",
+      "name": "Liraglutide",
+      "parent_ha": 266,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "YXSLJKQTIDHPOT-LJCJQEJUSA-N",
+      "name": "Cisatracurium besylate",
+      "parent_ha": 67,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "YXSLJKQTIDHPOT-UHFFFAOYSA-N",
+      "name": "Atracurium",
+      "parent_ha": 67,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "ZBVJFYPGLGEMIN-OYLNGHKZSA-N",
+      "name": "Triptorelin pamoate",
+      "parent_ha": 95,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "ZDRRIRUAESZNIH-JLSAMJFVSA-N",
+      "name": "Urofollitropin",
+      "parent_ha": 67,
+      "parent_reason": "too_large"
+    },
+    {
+      "parent_ik": "ZOEFCCMDUURGSE-CQVUSSRSSA-N",
+      "name": "Cosyntropin",
+      "parent_ha": 208,
+      "parent_reason": "too_large"
+    }
+  ]
+}
