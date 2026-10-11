@@ -6,7 +6,8 @@ known_metabolites/resources/metxbiodb/metxbiodb.csv
 known_metabolites/resources/GLORYx/gloryx_reference_dataset.json
 Biotransformer/
 Trash/
-Part2_Modeling&Ablation/modeling_descriptor/outputs/
-Part2_Modeling&Ablation/modeling_descriptor/modeling_outputs_desc/
-Part2_Modeling&Ablation/modeling_tierA/modeling_outputs*/
-Part2_Modeling&Ablation/modeling_tierB/modeling_outputs*/
+modeling/modeling_descriptor/outputs/
+modeling/modeling_descriptor/modeling_outputs_desc/
+modeling/modeling_tierA/modeling_outputs*/
+modeling/modeling_tierB/modeling_outputs*/
+modeling/modeling_descriptor_capN/outputs/
