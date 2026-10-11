@@ -1,0 +1,37 @@
+{
+  "experiment": "Tier B neural metabolic-change V0/V1/V2",
+  "tierB_rows": 1284,
+  "tierB_expected_rows": 1364,
+  "fold_rows": 1284,
+  "tierB_id_column": "drug_id",
+  "fold_id_column": "drug_id",
+  "frozen_fold_columns": [
+    "rep0_fold",
+    "rep1_fold",
+    "rep2_fold",
+    "rep3_fold",
+    "rep4_fold"
+  ],
+  "V0": "2048-bit parent RDKit fingerprint -> parent MLP -> classifier",
+  "V1": "parent MLP + shared delta-descriptor MLP + max pooling -> concatenation -> classifier",
+  "V2": "parent MLP + shared delta-descriptor MLP + attention pooling + residual gate -> classifier",
+  "descriptors": [
+    "MW",
+    "LogP",
+    "TPSA",
+    "HBD",
+    "HBA",
+    "RotBonds",
+    "HeavyAtoms",
+    "FormalCharge"
+  ],
+  "max_metabolites": 12,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "outer_cv": "existing frozen 5x5 grouped stratified folds from rep0_fold...rep4_fold; restrict to one repeat before outer train/validation split",
+  "inner_early_stopping_fraction": 0.15,
+  "device": "cpu"
+}

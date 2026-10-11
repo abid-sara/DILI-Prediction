@@ -1,0 +1,25 @@
+{
+  "experiment": "Tier B nested descriptor fine-tuning",
+  "tier_rows": 1284,
+  "outer_repeats": 5,
+  "outer_folds": 5,
+  "inner_split": "StratifiedGroupKFold; one split per outer fold",
+  "optuna_trials_per_model_per_outer_fold": 10,
+  "optuna_timeout_seconds_per_study": 2700,
+  "max_epochs_per_trial": 40,
+  "outer_validation_used_for_tuning": false,
+  "hyperparameters_refit_per_outer_fold": true,
+  "scaler_fit_on_inner_train_for_tuning": true,
+  "scaler_fit_on_outer_train_for_refit": true,
+  "descriptors": [
+    "MW",
+    "LogP",
+    "TPSA",
+    "HBD",
+    "HBA",
+    "RotBonds",
+    "HeavyAtoms",
+    "FormalCharge"
+  ],
+  "device": "cpu"
+}
