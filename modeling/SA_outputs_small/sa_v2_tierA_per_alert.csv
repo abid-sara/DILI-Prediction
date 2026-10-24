@@ -1,0 +1,28 @@
+alert,group,description,parent_count,metabolite_count,gained_count,dili_n,dili_parent_count,dili_metabolite_count,dili_gained_count,non_dili_n,non_dili_parent_count,non_dili_metabolite_count,non_dili_gained_count
+nitroarene,precursor,aromatic nitro (nitroreduction -> nitroso / hydroxylamine),14,13,0,272,10,9,0,107,4,4,0
+arom_amine,precursor,"benzenoid aniline-type amine (heteroaryl amines excluded), not an amide",26,30,8,272,20,24,6,107,6,6,2
+anilide,precursor,anilide (hydrolysis -> aniline; acetaminophen-type),28,33,10,272,23,26,8,107,5,7,2
+furan,precursor,furan -> cis-enedial / epoxide,3,2,0,272,3,2,0,107,0,0,0
+thiophene,precursor,thiophene -> S-oxide / epoxide,15,14,0,272,14,13,0,107,1,1,0
+hydrazine,precursor,"hydrazine / hydrazide -> diazene, radicals",4,4,1,272,3,3,1,107,1,1,0
+catechol_HQ,precursor,catechol / hydroquinone -> quinone,7,18,14,272,3,14,13,107,4,4,1
+aminophenol,precursor,o/p-aminophenol -> quinone-imine,3,29,26,272,3,25,22,107,0,4,4
+methylenedioxy,precursor,methylenedioxyphenyl -> carbene / catechol,3,2,0,272,3,2,0,107,0,0,0
+terminal_unsat,precursor,"terminal alkene / alkyne -> epoxide, ketene",10,13,3,272,7,10,3,107,3,3,0
+tzd,precursor,thiazolidinedione,3,1,0,272,3,1,0,107,0,0,0
+aminothiazole,precursor,2-aminothiazole,3,3,0,272,2,2,0,107,1,1,0
+azo,precursor,azo (reductive cleavage -> anilines),0,1,1,272,0,1,1,107,0,0,0
+alkyl_halide,precursor,alkylating alkyl Cl/Br/I (CF3 and aryl halides excluded),7,6,0,272,6,5,0,107,1,1,0
+aryl_sulfonamide,precursor,aryl sulfonamide (hypersensitivity-type idiosyncrasy),19,19,0,272,17,17,0,107,2,2,0
+carboxylic_acid,precursor,acid -> acyl glucuronide / acyl-CoA,50,118,69,272,40,84,45,107,10,34,24
+thiocarbonyl,precursor,thioamide / thiourea / thione -> S-oxides,2,1,0,272,0,0,0,107,2,1,0
+thiol,precursor,free thiol,0,1,1,272,0,1,1,107,0,0,0
+epoxide,product,epoxide / arene oxide,2,12,10,272,2,11,9,107,0,1,1
+quinone,product,quinone / quinone-imine / quinone-methide,0,1,1,272,0,1,1,107,0,0,0
+michael_acceptor,product,"acyclic alpha,beta-unsaturated ketone / aldehyde / amide / ester, free-acid-conjugated alkenes excluded",3,7,4,272,3,7,4,107,0,0,0
+aldehyde,product,aldehyde,0,12,12,272,0,7,7,107,0,5,5
+acyl_glucuronide,product,"acyl (ester) glucuronide, transacylating",0,22,22,272,0,19,19,107,0,3,3
+gsh_conjugate,product,GSH / Cys-Gly / Cys / mercapturate: evidence a reactive intermediate was trapped,1,1,0,272,1,1,0,107,0,0,0
+n_hydroxy,product,hydroxylamine / hydroxamic acid,1,8,7,272,1,8,7,107,0,0,0
+nitroso,product,nitroso,0,0,0,272,0,0,0,107,0,0,0
+iminium,product,iminium (amine-oxidation intermediate),0,0,0,272,0,0,0,107,0,0,0
