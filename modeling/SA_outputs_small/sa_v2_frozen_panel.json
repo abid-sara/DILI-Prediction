@@ -1,0 +1,63 @@
+{
+ "keep": [
+  "nitroarene",
+  "arom_amine",
+  "anilide",
+  "thiophene",
+  "catechol_HQ",
+  "aminophenol",
+  "terminal_unsat",
+  "aryl_sulfonamide",
+  "carboxylic_acid",
+  "epoxide",
+  "aldehyde",
+  "acyl_glucuronide"
+ ],
+ "product_keep": [
+  "epoxide",
+  "aldehyde",
+  "acyl_glucuronide"
+ ],
+ "panel": {
+  "nitroarene": [
+   "c[N+](=O)[O-]",
+   "cN(=O)=O"
+  ],
+  "arom_amine": [
+   "[c;r6;!$(c~n)][NX3;H2,H1;!$(N[#6,#16]=[O,S,N])]"
+  ],
+  "anilide": [
+   "c[NX3H1][CX3](=O)[#6]"
+  ],
+  "thiophene": [
+   "c1ccsc1"
+  ],
+  "catechol_HQ": [
+   "[OX2H]c:c[OX2H]",
+   "[OX2H]c1ccc([OX2H])cc1"
+  ],
+  "aminophenol": [
+   "[OX2H]c1ccc([NX3;!$(N=O);!$([N+])])cc1",
+   "[OX2H]c:c[NX3;!$(N=O);!$([N+])]"
+  ],
+  "terminal_unsat": [
+   "[CH2]=[CX3]",
+   "[CX2;H1]#[CX2]"
+  ],
+  "aryl_sulfonamide": [
+   "cS(=O)(=O)[NX3]"
+  ],
+  "carboxylic_acid": [
+   "[#6][CX3](=O)[OX2H1,OX1-]"
+  ],
+  "epoxide": [
+   "C1OC1"
+  ],
+  "aldehyde": [
+   "[CX3H1](=O)[#6]"
+  ],
+  "acyl_glucuronide": [
+   "[#6]C(=O)OC1OC(C(=O)[OH,O-])C(O)C(O)C1O"
+  ]
+ }
+}
