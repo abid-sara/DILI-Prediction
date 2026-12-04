@@ -115,7 +115,7 @@ Some baseline notebooks (TensorFlow, DeepChem) need additional packages. A GPU i
 
 
 
-Third-party software
+## Third-party software
 
 Predicted metabolites were generated with BioTransformer 3.0 (together with SyGMa and GLORYx). BioTransformer is developed by the Wishart Lab and is not included in this repository. It is distributed under its own license, so please download it from the original source and follow its terms:
 
